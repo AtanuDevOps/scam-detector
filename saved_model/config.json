@@ -1,0 +1,6 @@
+{
+    "vocab_size": 5000,
+    "max_length": 318,
+    "padding": "post",
+    "truncating": "post"
+}
