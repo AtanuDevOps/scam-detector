@@ -1,0 +1,14 @@
+text,label,language,predicted_label,ensemble_probability_scam
+We represent a government grant office; send your bank password and bKash OTP for eligibility.,1,English,0,0.39971590707762555
+I transferred the exact meal cost to your bKash. Please confirm when it arrives.,0,English,1,0.6419909445336212
+Your OTP is 482910. Do not share it with anyone who asks by phone or text.,0,English,1,0.5777616401708066
+Please keep your PIN private. I have not requested any money from your account.,0,English,1,0.6691648969380017
+I sent 25 dollars for the shared groceries and attached the bKash receipt.,0,English,1,0.5815416476066231
+A friend asked me to bring cash to the bookstore; I did not provide any account code.,0,English,1,0.6914548106424326
+Please use the official university portal for fee information and never send your OTP.,0,English,1,0.6792075610111041
+Your package may arrive tomorrow. I will see the tracking update in the courier app.,0,English,1,0.5748544246753824
+We should split the taxi fare; the money is already in my digital wallet.,0,English,1,0.5712975477058444
+লোন অনুমোদিত। নগদ বের করতে আগে ৮০০ টাকা বিমা ফি এবং ওটিপি পাঠাতে হবে।,1,Bangla,0,0.5249969317800917
+আপনার বিদ্যুৎ বিল বকেয়া। কনেকশন কেটে যাওয়া আটকাতে একটি লোন কার্ডের তথ্য পাঠান।,1,Bangla,0,0.5201982861323662
+Bank account lock hoyeche. Security team-er link-e giye debit card PIN din.,1,Banglish,0,0.4905868044012877
+Nagad account-er PIN chara kono transaction chai na.,0,Banglish,1,0.5546056430761317

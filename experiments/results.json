@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "clean_rows": 1339,
+  "excluded_conflicting_groups": 4,
+  "split_rows": {
+    "train": 937,
+    "validation": 201,
+    "test": 201
+  },
+  "winner": "B_normalized_masked_bilstm",
+  "winner_selection": "highest scam recall, then scam F1, then macro F1",
+  "test": {
+    "model": "B_normalized_masked_bilstm",
+    "split": "test",
+    "source": "overall",
+    "precision_safe": 0.98,
+    "recall_safe": 0.9333333333333333,
+    "f1_safe": 0.9560975609756097,
+    "precision_scam": 0.9306930693069307,
+    "recall_scam": 0.9791666666666666,
+    "f1_scam": 0.9543147208121827,
+    "f1_macro": 0.9552061408938962,
+    "accuracy": 0.9552238805970149,
+    "confusion_matrix": "[[98, 7], [2, 94]]"
+  }
+}

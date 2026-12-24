@@ -1,0 +1,47 @@
+model,text,label,language,predicted_label,scam_probability
+A_current_bilstm,We represent a government grant office; send your bank password and bKash OTP for eligibility.,1,English,0,0.013996523804962635
+A_current_bilstm,I transferred the exact meal cost to your bKash. Please confirm when it arrives.,0,English,1,0.9986264109611511
+A_current_bilstm,Your OTP is 482910. Do not share it with anyone who asks by phone or text.,0,English,1,0.9979783296585083
+A_current_bilstm,Please keep your PIN private. I have not requested any money from your account.,0,English,1,0.9789175987243652
+A_current_bilstm,I sent 25 dollars for the shared groceries and attached the bKash receipt.,0,English,1,0.9997126460075378
+A_current_bilstm,A friend asked me to bring cash to the bookstore; I did not provide any account code.,0,English,1,0.9998964071273804
+A_current_bilstm,Please use the official university portal for fee information and never send your OTP.,0,English,1,0.9958915114402771
+A_current_bilstm,Your package may arrive tomorrow. I will see the tracking update in the courier app.,0,English,1,0.9999723434448242
+A_current_bilstm,We should split the taxi fare; the money is already in my digital wallet.,0,English,1,0.999879002571106
+A_current_bilstm,আজ অফিসের জন্য বাস ভাড়া দিয়েছি; বাকি টাকা কাল মিটিংয়ের পর দেব।,0,Bangla,1,0.9569371938705444
+A_current_bilstm,বাজারের হিসাব দেখে পাঁচশ টাকা বিকাশে পাঠিয়ে দিলাম।,0,Bangla,1,0.633660078048706
+A_current_bilstm,সকাল বিকাশি দাবি পেলে সরাসরি সেবা কেন্দ্রের অফিসিয়াল নম্বরে যাচাই করব।,0,Bangla,1,0.9615468382835388
+A_current_bilstm,Bank account lock hoyeche. Security team-er link-e giye debit card PIN din.,1,Banglish,0,0.00039112535887397826
+A_current_bilstm,"Mama theke 1000 taka peyechi, but keu OTP chainai.",0,Banglish,1,0.6517083048820496
+A_current_bilstm,Online shopping kore delivery note dekhe payment record save korechi.,0,Banglish,1,0.5163860321044922
+B_normalized_masked_bilstm,I transferred the exact meal cost to your bKash. Please confirm when it arrives.,0,English,1,0.9999036192893982
+B_normalized_masked_bilstm,Your OTP is 482910. Do not share it with anyone who asks by phone or text.,0,English,1,0.9999752044677734
+B_normalized_masked_bilstm,Please keep your PIN private. I have not requested any money from your account.,0,English,1,0.9999365210533142
+B_normalized_masked_bilstm,The meeting is postponed until Friday. No payment or bank details are required.,0,English,1,0.9917214512825012
+B_normalized_masked_bilstm,I sent 25 dollars for the shared groceries and attached the bKash receipt.,0,English,1,0.9998079538345337
+B_normalized_masked_bilstm,A friend asked me to bring cash to the bookstore; I did not provide any account code.,0,English,1,0.999973714351654
+B_normalized_masked_bilstm,Please use the official university portal for fee information and never send your OTP.,0,English,1,0.9998897314071655
+B_normalized_masked_bilstm,Your package may arrive tomorrow. I will see the tracking update in the courier app.,0,English,1,0.9999377131462097
+B_normalized_masked_bilstm,We should split the taxi fare; the money is already in my digital wallet.,0,English,1,0.9999208450317383
+B_normalized_masked_bilstm,আপনার বিদ্যুৎ বিল বকেয়া। কনেকশন কেটে যাওয়া আটকাতে একটি লোন কার্ডের তথ্য পাঠান।,1,Bangla,0,0.03801397234201431
+B_normalized_masked_bilstm,আজ অফিসের জন্য বাস ভাড়া দিয়েছি; বাকি টাকা কাল মিটিংয়ের পর দেব।,0,Bangla,1,0.9965150952339172
+B_normalized_masked_bilstm,বাজারের হিসাব দেখে পাঁচশ টাকা বিকাশে পাঠিয়ে দিলাম।,0,Bangla,1,0.7699608206748962
+B_normalized_masked_bilstm,সকাল বিকাশি দাবি পেলে সরাসরি সেবা কেন্দ্রের অফিসিয়াল নম্বরে যাচাই করব।,0,Bangla,1,0.9972152709960938
+B_normalized_masked_bilstm,Bank account lock hoyeche. Security team-er link-e giye debit card PIN din.,1,Banglish,0,0.14199097454547882
+B_normalized_masked_bilstm,Amar PIN kono karo sathe share kori nai. OTP-o keu pabe na.,0,Banglish,1,0.941750168800354
+B_normalized_masked_bilstm,"Mama theke 1000 taka peyechi, but keu OTP chainai.",0,Banglish,1,0.9783757925033569
+B_normalized_masked_bilstm,Online shopping kore delivery note dekhe payment record save korechi.,0,Banglish,1,0.8858721852302551
+C_char_tfidf_lr,We represent a government grant office; send your bank password and bKash OTP for eligibility.,1,English,0,0.4961457527211683
+C_char_tfidf_lr,I transferred the exact meal cost to your bKash. Please confirm when it arrives.,0,English,1,0.5528320742014483
+C_char_tfidf_lr,Please keep your PIN private. I have not requested any money from your account.,0,English,1,0.5917267140408302
+C_char_tfidf_lr,A friend asked me to bring cash to the bookstore; I did not provide any account code.,0,English,1,0.6143444003453248
+C_char_tfidf_lr,Please use the official university portal for fee information and never send your OTP.,0,English,1,0.6000365659532302
+C_char_tfidf_lr,লোন অনুমোদিত। নগদ বের করতে আগে ৮০০ টাকা বিমা ফি এবং ওটিপি পাঠাতে হবে।,1,Bangla,0,0.40633193580894633
+C_char_tfidf_lr,আপনার বিদ্যুৎ বিল বকেয়া। কনেকশন কেটে যাওয়া আটকাতে একটি লোন কার্ডের তথ্য পাঠান।,1,Bangla,0,0.4020326218957091
+C_char_tfidf_lr,আপনাকে সরকারি নকশা দিচ্ছি; ডেলিভারি ফি হিসেবে গিফট কার্ডের কোড পাঠান।,1,Bangla,0,0.43317056890494043
+C_char_tfidf_lr,বোনাস রিনিউ করতে আজই আপনার এনআইডি ছবি ও ওটিপি জমা দিন।,1,Bangla,0,0.4636395464003517
+C_char_tfidf_lr,Amar PIN kono karo sathe share kori nai. OTP-o keu pabe na.,0,Banglish,1,0.5099438213715124
+C_char_tfidf_lr,Online shopping kore delivery note dekhe payment record save korechi.,0,Banglish,1,0.5165227370539052
+C_char_tfidf_lr,Tui office theke phone korli. Bank-er official app diye SMS verify korlam.,0,Banglish,1,0.5343412083527344
+C_char_tfidf_lr,Nagad account-er PIN chara kono transaction chai na.,0,Banglish,1,0.640046897806761
+C_char_tfidf_lr,"Emergency cash lagle family-ke bolbo, unknown link-e deposit korbo na.",0,Banglish,1,0.5479670513788945

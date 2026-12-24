@@ -1,0 +1,8 @@
+{
+  "max_length": 318,
+  "padding": "post",
+  "truncating": "post",
+  "weight_a": 0.2,
+  "weight_c": 0.8,
+  "threshold": 0.53
+}
