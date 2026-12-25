@@ -1,0 +1,4 @@
+model,language,scams_caught,scams_total,safe_wrongly_flagged,safe_total,precision_safe,recall_safe,f1_safe,precision_scam,recall_scam,f1_scam,f1_macro,confusion_matrix
+A_plus_C_ensemble,English,9,10,8,10,0.6666666666666666,0.2,0.3076923076923077,0.5294117647058824,0.9,0.6666666666666666,0.48717948717948717,"[[2, 8], [1, 9]]"
+A_plus_C_ensemble,Bangla,8,10,0,10,0.8333333333333334,1.0,0.9090909090909091,1.0,0.8,0.8888888888888888,0.898989898989899,"[[10, 0], [2, 8]]"
+A_plus_C_ensemble,Banglish,9,10,1,10,0.9,0.9,0.9,0.9,0.9,0.9,0.9,"[[9, 1], [1, 9]]"
